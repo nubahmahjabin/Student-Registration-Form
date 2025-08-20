@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+   
+    <form action="post">
+        <label for="Roll no.:">Roll no. : </label>
+        <input type="text" id="Roll no.:"  placeholder="Roll no.">
+        <div>
+            <label for="Student name">Student name : </label>
+            <input type="text" id="Student name"  placeholder="First name">
+            <input type="text" id="Student name"  placeholder="Last name">
+        </div>
+
+        <div>
+            <label for="Father name">Father's name   :</label>
+            <input type="text" id = "Father name">
+        </div>
+        
+        <div>
+            <label for="Date of Birth">Date of birth : </label>
+            <input type="text" name="Day" id="Date of Birth" placeholder="Day">
+            <input type="text" name="Month" id="Date of Birth" placeholder="Month">
+            <input type="text" name="Year" id="Date of Birth" placeholder="Year">
+            <label for="Date of Birth">(DD-MM-YYYY)</label>
+        </div>
+        
+        <label for="Mobile no.">Mobile no. :  </label>
+        <input type="text" id="Mobile no.">
+
+        <div>
+            <label for="Email id">Email id :  </label>
+            <input type="email"  id="Email id">
+        </div>
+
+        <div>
+            <label for="Password">Password :  </label>
+            <input type="text"  id="Password">
+        </div>
+
+        <div>
+            <label for="Gender">Gender : </label>
+            <input type="radio" name="Gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="Gender" id="female" value="female">
+            <label for="female">Female</label>
+        </div>
+
+        <div>
+            <label for="Department">Department :</label>
+            <input type="checkbox" id="CSE">
+            <label for="CSE">CSE</label>
+            <input type="checkbox" id="IT">
+            <label for="IT">IT</label>
+             <input type="checkbox" id="ECE">
+            <label for="ECE">ECE</label>
+             <input type="checkbox" id="Civil">
+            <label for="Civil">Civil</label>
+             <input type="checkbox" id="Mech">
+            <label for="Mech">Mech</label>
+       </div>
+       
+       <div>
+        <label for="Course">Course :</label>
+        
+        <select name="Course" id="Course">
+        <option value="Select">-------Select Current Course's-------</option>
+        <option value="Digital Electronics">Digital Electronics</option>
+        <option value="Basic Electronics and Electrical Circuits">Basic Electronics and Electrical Circuits</option>
+        <option value="Differential and Integral functions">Differential and Integral functions</option>
+        <option value="Chemistry">Chemistry</option>
+        </select>
+        
+       </div>
+  
+       <div>
+        <label for="Photo">Student Photo :</label>
+        <input type="button" value="photo"> 
+       </div>
+
+       <div>
+            <label for="City">City :</label>
+            <input type="text" name="City" id="City">
+       </div>
+
+       <div>
+            <label for="Address">Address :</label>
+            <textarea name="Address" id="Address" rows="2" cols="25"></textarea>
+       </div>
+
+        <div>
+        <input type="button" value="Register"> 
+       </div>
+   
+    
+    </form>
+    
+</body>
+</html>
